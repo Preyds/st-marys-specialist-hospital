@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Mary's Specialist Hospital | Luxury Medical Care</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <style>
+        :root {
+            --navy: #1A2B48;
+            --gold: #D4AF37;
+            --light: #F9F9FB;
+        }
+        body { font-family: 'Montserrat', sans-serif; margin: 0; background: var(--light); color: var(--navy); }
+        
+        header { 
+            height: 80vh; 
+            background: linear-gradient(rgba(26, 43, 72, 0.8), rgba(26, 43, 72, 0.8)), url('hospital-bg.jpg'); 
+            background-size: cover;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white;
+        }
+
+        .cta-btn {
+            background: var(--gold); color: white; padding: 15px 40px; text-decoration: none; border-radius: 50px;
+            font-weight: bold; transition: transform 0.3s ease; margin-top: 20px;
+        }
+        .cta-btn:hover { transform: scale(1.1); background: #b8962e; }
+
+        .info-bar { background: white; padding: 20px; display: flex; justify-content: space-around; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        
+        .specialties { padding: 80px 20px; text-align: center; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; max-width: 1200px; margin: auto; }
+        .card { background: white; padding: 30px; border-bottom: 4px solid var(--gold); transition: 0.3s; }
+        .card:hover { transform: translateY(-10px); }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 data-aos="fade-down" style="font-family: 'Playfair Display'; font-size: 3rem;">St. Mary's Specialist Hospital</h1>
+        <p data-aos="fade-up">Exceptional Healthcare in the Heart of Omole Phase 1</p>
+        <a href="tel:08121271616" class="cta-btn">Immediate Consultation</a>
+    </header>
+
+    <section class="info-bar">
+        <div><strong>📍 Location:</strong> Plot 458, Titilayo Adedoyin St, Omole</div>
+        <div><strong>⏰ Status:</strong> Open 24 Hours</div>
+        <div><strong>📞 Call:</strong> 0812 127 1616</div>
+    </section>
+
+    <section class="specialties">
+        <h2 style="font-family: 'Playfair Display';">Our Specialist Pillars</h2>
+        <div class="grid">
+            <div class="card" data-aos="zoom-in">
+                <h3>Primary Care</h3>
+                <p>Comprehensive wellness exams and family medicine.</p>
+            </div>
+            <div class="card" data-aos="zoom-in" data-aos-delay="100">
+                <h3>Specialist Surgery</h3>
+                <p>Advanced surgical procedures with expert consultants.</p>
+            </div>
+            <div class="card" data-aos="zoom-in" data-aos-delay="200">
+                <h3>Diagnostic Lab</h3>
+                <p>24/7 precise medical imaging and laboratory services.</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        AOS.init({ duration: 1000 });
+    </script>
+</body>
+</html>
